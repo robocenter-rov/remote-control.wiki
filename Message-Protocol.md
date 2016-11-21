@@ -7,6 +7,7 @@
 Ниже представлен формат данных. В процессе реализации может меняться!
 
 **Level 1**:
+
     DigitalWrite:
         Pin int
         Value bool
@@ -16,6 +17,7 @@
         Value int
 	
 **Level 2**:
+
     SetMotorsSpeed:
         Motor1Speed float
         Motor2Speed float
@@ -24,6 +26,7 @@
         Motor6Speed float
 
 **Level 3**:
+
     SetPosition:
         Position float //depth
 	
