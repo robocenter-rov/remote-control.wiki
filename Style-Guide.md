@@ -3,9 +3,21 @@
 ## Содержание:
 
   1. [Header files](#header-files)
+  1. [Scoping](#scoping)
+  1. [Classes](#classes)
+  1. [Functions](#functions)
+  1. [Other C++ Features](#other-c++-features)
+  1. [Naming](#naming)
+  1. [Comments](#comments)
+  1. [Formatting](#formatting)
 
 ## Header files
-
+##
+##
+##
+##
+##
+##
 ### The #define guard
 
 Каждый *.h файл должен содержать #define guards.
