@@ -2,20 +2,20 @@
 
 ## Содержание:
 
-  1. [Header files](#header-files)
-  1. [Scoping](#scoping)
-  1. [Classes](#classes)
-  1. [Functions](#functions)
-  1. [Other C++ Features](#other-c-features)
-  1. [Naming](#naming)
-  1. [Comments](#comments)
-  1. [Formatting](#formatting)
+  1. [Header файлы](#header-файлы)
+  1. [Области видимости](#Области-видимости)
+  1. [Классы](#Классы)
+  1. [Функции](#Функции)
+  1. [Другие особенности C++](#Другие-особенности-с)
+  1. [Именование](#Именование)
+  1. [Комментарии](#Комментарии)
+  1. [Форматирование кода](#Форматирование-кода)
 
-## Goals of the Style Guide
+## Зачем нужен Style Guide
 
 //TODO
 
-## Header files
+## Header файлы
 
 ### The #define guard
 
@@ -36,30 +36,30 @@
     #endif  // FOO_BAR_BAZ_H_
     ```
     
-## Scoping
+## Области видимости
 
 //TODO
 
-## Classes
+## Классы
 
 //TODO
 
-## Functions
+## Функции
 
 //TODO
 
-## Other C++ Features
+## Другие особенности C++
 
 //TODO
 
-## Naming
+## Именование
 
 //TODO
 
-## Comments
+## Комментарии
 
 //TODO
 
-## Formatting
+## Форматирование кода
 
 //TODO
