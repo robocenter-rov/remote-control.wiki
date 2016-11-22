@@ -11,6 +11,10 @@
   1. [Comments](#comments)
   1. [Formatting](#formatting)
 
+## Goals of the Style Guide
+
+//TODO
+
 ## Header files
 
 ### The #define guard
