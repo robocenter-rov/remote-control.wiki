@@ -14,7 +14,7 @@
 
 Пример:
 
-+ `foo/src/bar/baz.h`
++ `foo/bar/baz.h`
 
     ```c++
     #ifndef FOO_BAR_BAZ_H_
