@@ -1,5 +1,16 @@
 # ROV Control Style Guide
 
+http://wiki.qt.io/Qt_Coding_Style#Switch_statements
+https://habrahabr.ru/post/150329/
+
+
+
+
+
+
+
+
+
 ## Содержание:
 
   1. [Header файлы](#header-файлы)
